@@ -15,3 +15,6 @@ name = name.strip().title()
 # Display a welcome message
 print(f"Hello, {name}!")
 print("Welcome to Python.")
+
+
+
